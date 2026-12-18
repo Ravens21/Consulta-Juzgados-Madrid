@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:30:10.283770+00:00",
+ "updated": "2026-12-18T21:35:28.638765+00:00",
  "source": "https://icpm.es/actualidad_noticias.asp",
  "count": 5,
  "items": [
@@ -7,31 +7,31 @@
    "t": "Entrega de reconocimientos a los empleados/as que han cumplido 25 años de servicio y jubilaciones",
    "d": "18/12/2026",
    "u": "https://icpm.es/actualidad_noticias.asp?id=7619",
-   "s": "En el día de ayer celebramos un emotivo acto para reconocer el trabajo, compromiso y lealtad…"
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7619').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7619'; else document.getElementById('idNotPermane"
   },
   {
    "t": "Junta General Ordinaria: aprobado el presupuesto del ICPM para 2027",
    "d": "17/12/2026",
    "u": "https://icpm.es/actualidad_noticias.asp?id=7618",
-   "s": "La Junta General Ordinaria aprobó en el día de ayer por mayoría de votos el proyecto de…"
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7618').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7618'; else document.getElementById('idNotPermane"
   },
   {
    "t": "LexNET | Justificante de parada 15 de diciembre",
    "d": "16/12/2026",
    "u": "https://icpm.es/actualidad_noticias.asp?id=7616",
-   "s": "Facilitamos enlace al justificante por anomalía en el servicio de ayer, día 15 de diciembre…"
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7616').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7616'; else document.getElementById('idNotPermane"
   },
   {
    "t": "Lotería de Navidad ICPM | Últimas participaciones disponibles",
    "d": "16/12/2026",
    "u": "https://icpm.es/actualidad_noticias.asp?id=7617",
-   "s": "Recordamos que mañana, jueves día 17, termina la venta libre de participaciones de lotería…"
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7617').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7617'; else document.getElementById('idNotPermane"
   },
   {
    "t": "Agendas profesionales | Fiestas laborales 2027",
    "d": "15/12/2026",
    "u": "https://icpm.es/actualidad_noticias.asp?id=7614",
-   "s": "La Comunidad de Madrid ha aprobado el calendario laboral de 2027 con 12 días festivos, más…"
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7614').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7614'; else document.getElementById('idNotPermane"
   }
  ]
 }
