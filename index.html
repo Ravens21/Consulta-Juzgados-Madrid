@@ -250,6 +250,20 @@ input:focus,select:focus{border-color:#2563eb;background:#fff}
 .subtab.active{background:#16243d;color:#e8c98a;border-color:#16243d}
 @media(prefers-color-scheme:dark){.subtab{background:#1a2233;border-color:#2a3550;color:#8a9ab0}.subtab.active{background:#1e3050;color:#e8c98a;border-color:#3b5078}}
 .subtabs-content{padding-top:0}
+.noticias-head{margin-bottom:12px}
+.noticias-title{font-family:'DM Sans',sans-serif;font-size:calc(18px * var(--fs));font-weight:700;color:#16243d}
+@media(prefers-color-scheme:dark){.noticias-title{color:#e8c98a}}
+.noticias-sub{font-size:calc(12px * var(--fs));color:#6b7280;margin-top:2px}
+.noticias-lista{display:flex;flex-direction:column;gap:10px}
+.noticia-card{display:block;text-decoration:none;background:#fff;border:1.5px solid #e2ddd5;border-left:4px solid #2563eb;border-radius:10px;padding:12px 14px;transition:.15s}
+.noticia-card:hover{box-shadow:0 4px 14px rgba(0,0,0,.08);transform:translateY(-1px)}
+.noticia-fecha{font-size:calc(11px * var(--fs));font-weight:700;color:#2563eb;letter-spacing:.3px}
+.noticia-titulo{font-size:calc(14px * var(--fs));font-weight:600;color:#16243d;line-height:1.35;margin:3px 0}
+.noticia-resumen{font-size:calc(12px * var(--fs));color:#6b7280;line-height:1.45}
+.noticia-link{font-size:calc(11px * var(--fs));color:#2563eb;font-weight:600;margin-top:6px}
+.noticias-updated{text-align:center;font-size:calc(10px * var(--fs));color:#9ca3af;margin-top:12px}
+.noticias-all{display:block;text-align:center;margin-top:10px;font-size:calc(13px * var(--fs));font-weight:600;color:#2563eb;text-decoration:none}
+@media(prefers-color-scheme:dark){.noticia-card{background:#1a2233;border-color:#2a3550}.noticia-titulo{color:#e8e9ec}}
 .tabs-sub-wrap{padding:6px 2px 10px;display:flex;flex-direction:column;gap:4px}
 .tabsel-lbl{font-size:calc(9px * var(--fs));letter-spacing:.7px;text-transform:uppercase;color:#9ca3af;font-weight:700;padding-left:2px}
 .tab-select{width:100%;padding:12px 14px;font-size:calc(15px * var(--fs));font-weight:600;font-family:'DM Sans',sans-serif;border:1.5px solid #c5d3e8;border-radius:10px;background:#16243d;color:#e8c98a;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23e8c98a' stroke-width='3'><path d='M6 9l6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:right 14px center}
@@ -466,6 +480,7 @@ textarea{width:100%;padding:9px 12px;border-radius:8px;border:1.5px solid #c5d3e
       <button class="tab-main active" onclick="setMainTab('juzgados',this)">⚖️ Juzgados Madrid</button>
       <button class="tab-main" onclick="setMainTab('avisos',this)">📢 Avisos</button>
       <button class="tab-main" onclick="setMainTab('serviproc',this)">📨 Serviproc</button>
+      <button class="tab-main" onclick="setMainTab('noticias',this)">📰 Noticias</button>
     </div>
   </div>
 
@@ -717,6 +732,18 @@ textarea{width:100%;padding:9px 12px;border-radius:8px;border:1.5px solid #c5d3e
       <button class="btn-primary" onclick="enviarServiproc()">✉️ Enviar a SERVIPROC</button>
       <p class="hint">Se abrirá tu cliente de correo con el mensaje ya redactado dirigido a <strong>serviproc@icpm.es</strong>.</p>
     </div>
+  </div>
+</div>
+
+<div id="sp-main-noticias" class="sp-main">
+  <div class="main-panel-body">
+    <div class="noticias-head">
+      <div class="noticias-title">📰 Noticias del ICPM</div>
+      <div class="noticias-sub">Últimas publicaciones del Ilustre Colegio de Procuradores de Madrid</div>
+    </div>
+    <div id="noticias-lista" class="noticias-lista"><div class="av-empty">Cargando noticias…</div></div>
+    <div id="noticias-updated" class="noticias-updated"></div>
+    <a class="noticias-all" href="https://icpm.es/actualidad_noticias.asp" target="_blank" rel="noopener">Ver todas en icpm.es ↗</a>
   </div>
 </div>
 
@@ -1114,6 +1141,28 @@ function setMainTab(name,btn){
   document.querySelectorAll('.sp-main').forEach(p=>p.classList.remove('active'));
   btn.classList.add('active');
   document.getElementById('sp-main-'+name).classList.add('active');
+  if(name==='noticias')renderNoticias();
+}
+
+// ── NOTICIAS ICPM (noticias.json generado por GitHub Actions) ──
+let _noticiasCargadas=false;
+function renderNoticias(){
+  if(_noticiasCargadas)return;
+  const lista=document.getElementById('noticias-lista');
+  fetch('noticias.json?_='+Date.now()).then(r=>{if(!r.ok)throw new Error('http');return r.json();}).then(data=>{
+    _noticiasCargadas=true;
+    const items=(data&&data.items)||[];
+    if(!items.length){lista.innerHTML='<div class="av-empty">No hay noticias disponibles.</div>';return;}
+    lista.innerHTML=items.map(n=>`<a class="noticia-card" href="${n.u}" target="_blank" rel="noopener">
+      <div class="noticia-fecha">${n.d||''}</div>
+      <div class="noticia-titulo">${n.t}</div>
+      ${n.s?`<div class="noticia-resumen">${n.s}</div>`:''}
+      <div class="noticia-link">Leer en icpm.es ↗</div>
+    </a>`).join('');
+    if(data.updated){const dt=new Date(data.updated);document.getElementById('noticias-updated').textContent='Actualizado: '+dt.toLocaleString('es-ES',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});}
+  }).catch(()=>{
+    lista.innerHTML='<div class="av-empty">No se pudieron cargar las noticias.<br><a href="https://icpm.es/actualidad_noticias.asp" target="_blank" rel="noopener" style="color:#2563eb">Abrir noticias del ICPM ↗</a></div>';
+  });
 }
 
 // ── SERVIPROC ──
