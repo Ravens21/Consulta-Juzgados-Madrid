@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-20T12:14:20.526958+00:00",
+ "updated": "2026-12-21T15:17:56.906803+00:00",
  "source": "https://icpm.es/actualidad_noticias.asp",
  "count": 5,
  "items": [
+  {
+   "t": "COMUNICADO ICPM | Rechazo presentación de escritos",
+   "d": "21/12/2026",
+   "u": "https://icpm.es/actualidad_noticias.asp?id=7620",
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7620').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7620'; else document.getElementById('idNotPermane"
+  },
   {
    "t": "Entrega de reconocimientos a los empleados/as que han cumplido 25 años de servicio y jubilaciones",
    "d": "18/12/2026",
@@ -26,12 +32,6 @@
    "d": "16/12/2026",
    "u": "https://icpm.es/actualidad_noticias.asp?id=7617",
    "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7617').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7617'; else document.getElementById('idNotPermane"
-  },
-  {
-   "t": "Agendas profesionales | Fiestas laborales 2027",
-   "d": "15/12/2026",
-   "u": "https://icpm.es/actualidad_noticias.asp?id=7614",
-   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7614').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7614'; else document.getElementById('idNotPermane"
   }
  ]
 }
