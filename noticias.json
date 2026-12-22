@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-21T15:17:56.906803+00:00",
+ "updated": "2026-12-22T13:59:30.975859+00:00",
  "source": "https://icpm.es/actualidad_noticias.asp",
  "count": 5,
  "items": [
+  {
+   "t": "✨ Feliz Navidad 2026",
+   "d": "22/12/2026",
+   "u": "https://icpm.es/actualidad_noticias.asp?id=7621",
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7621').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7621'; else document.getElementById('idNotPermane"
+  },
   {
    "t": "COMUNICADO ICPM | Rechazo presentación de escritos",
    "d": "21/12/2026",
@@ -26,12 +32,6 @@
    "d": "16/12/2026",
    "u": "https://icpm.es/actualidad_noticias.asp?id=7616",
    "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7616').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7616'; else document.getElementById('idNotPermane"
-  },
-  {
-   "t": "Lotería de Navidad ICPM | Últimas participaciones disponibles",
-   "d": "16/12/2026",
-   "u": "https://icpm.es/actualidad_noticias.asp?id=7617",
-   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7617').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7617'; else document.getElementById('idNotPermane"
   }
  ]
 }
