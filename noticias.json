@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-22T13:59:30.975859+00:00",
+ "updated": "2026-12-23T13:47:51.936963+00:00",
  "source": "https://icpm.es/actualidad_noticias.asp",
  "count": 5,
  "items": [
+  {
+   "t": "JUSTICIA GRATUITA Y TURNO DE OFICIO: abono cantidades pendientes Comunidad",
+   "d": "23/12/2026",
+   "u": "https://icpm.es/actualidad_noticias.asp?id=7622",
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7622').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7622'; else document.getElementById('idNotPermane"
+  },
   {
    "t": "✨ Feliz Navidad 2026",
    "d": "22/12/2026",
@@ -26,12 +32,6 @@
    "d": "17/12/2026",
    "u": "https://icpm.es/actualidad_noticias.asp?id=7618",
    "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7618').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7618'; else document.getElementById('idNotPermane"
-  },
-  {
-   "t": "LexNET | Justificante de parada 15 de diciembre",
-   "d": "16/12/2026",
-   "u": "https://icpm.es/actualidad_noticias.asp?id=7616",
-   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7616').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7616'; else document.getElementById('idNotPermane"
   }
  ]
 }
