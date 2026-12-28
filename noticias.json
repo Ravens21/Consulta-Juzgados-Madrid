@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-27T13:15:06.001474+00:00",
+ "updated": "2026-12-28T16:37:20.519431+00:00",
  "source": "https://icpm.es/actualidad_noticias.asp",
  "count": 5,
  "items": [
+  {
+   "t": "Justicia Gratuita: abono cantidades pendientes Ministerio",
+   "d": "28/12/2026",
+   "u": "https://icpm.es/actualidad_noticias.asp?id=7623",
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7623').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7623'; else document.getElementById('idNotPermane"
+  },
+  {
+   "t": "LexNET | Incidencia en el servicio",
+   "d": "28/12/2026",
+   "u": "https://icpm.es/actualidad_noticias.asp?id=7624",
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7624').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7624'; else document.getElementById('idNotPermane"
+  },
+  {
+   "t": "LexNET | Incidencia resuelta",
+   "d": "28/12/2026",
+   "u": "https://icpm.es/actualidad_noticias.asp?id=7625",
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7625').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7625'; else document.getElementById('idNotPermane"
+  },
   {
    "t": "JUSTICIA GRATUITA Y TURNO DE OFICIO: abono cantidades pendientes Comunidad",
    "d": "23/12/2026",
@@ -14,24 +32,6 @@
    "d": "22/12/2026",
    "u": "https://icpm.es/actualidad_noticias.asp?id=7621",
    "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7621').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7621'; else document.getElementById('idNotPermane"
-  },
-  {
-   "t": "COMUNICADO ICPM | Rechazo presentación de escritos",
-   "d": "21/12/2026",
-   "u": "https://icpm.es/actualidad_noticias.asp?id=7620",
-   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7620').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7620'; else document.getElementById('idNotPermane"
-  },
-  {
-   "t": "Entrega de reconocimientos a los empleados/as que han cumplido 25 años de servicio y jubilaciones",
-   "d": "18/12/2026",
-   "u": "https://icpm.es/actualidad_noticias.asp?id=7619",
-   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7619').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7619'; else document.getElementById('idNotPermane"
-  },
-  {
-   "t": "Junta General Ordinaria: aprobado el presupuesto del ICPM para 2027",
-   "d": "17/12/2026",
-   "u": "https://icpm.es/actualidad_noticias.asp?id=7618",
-   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7618').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7618'; else document.getElementById('idNotPermane"
   }
  ]
 }
