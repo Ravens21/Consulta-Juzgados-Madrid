@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-28T16:37:20.519431+00:00",
+ "updated": "2026-12-29T14:59:32.586535+00:00",
  "source": "https://icpm.es/actualidad_noticias.asp",
  "count": 5,
  "items": [
+  {
+   "t": "LexNET | Justificante incidencia técnica del 28 de diciembre",
+   "d": "29/12/2026",
+   "u": "https://icpm.es/actualidad_noticias.asp?id=7626",
+   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7626').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7626'; else document.getElementById('idNotPermane"
+  },
   {
    "t": "Justicia Gratuita: abono cantidades pendientes Ministerio",
    "d": "28/12/2026",
@@ -26,12 +32,6 @@
    "d": "23/12/2026",
    "u": "https://icpm.es/actualidad_noticias.asp?id=7622",
    "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7622').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7622'; else document.getElementById('idNotPermane"
-  },
-  {
-   "t": "✨ Feliz Navidad 2026",
-   "d": "22/12/2026",
-   "u": "https://icpm.es/actualidad_noticias.asp?id=7621",
-   "s": "if (navigator.userAgent.match(/iPhone|Android/i)) document.getElementById('idNotPermanente7621').href='whatsapp://send?text=https://www.icpm.es/actualidad_noticias.asp?id=7621'; else document.getElementById('idNotPermane"
   }
  ]
 }
